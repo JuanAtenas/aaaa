@@ -1,0 +1,182 @@
+/* =========================
+   FORM CARD
+   ========================= */
+
+.form-card {
+    background: white;
+    border-radius: 22px;
+    padding: 32px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.08);
+}
+
+/* SECCIONES */
+.form-section {
+    margin-bottom: 28px;
+}
+
+.form-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #2F5597;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.form-title i {
+    color: #F28C28;
+}
+
+/* INPUTS */
+.form-card label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #374151;
+}
+
+.form-card input,
+.form-card textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #D1D5DB;
+    background: #F9FAFB;
+    transition: border .2s, box-shadow .2s, background .2s;
+}
+
+.form-card input:focus,
+.form-card textarea:focus {
+    outline: none;
+    border-color: #2F5597;
+    box-shadow: 0 0 0 2px rgba(47,85,151,.15);
+    background: white;
+}
+
+/* BOTONES */
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 14px;
+}
+
+.btn-primary {
+    background: #2F5597;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background .2s, transform .15s;
+}
+
+.btn-primary:hover {
+    background: #1E3A5F;
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background: #F3F4F6;
+    padding: 12px 22px;
+    border-radius: 14px;
+    border: 1px solid #D1D5DB;
+    font-weight: 500;
+}
+
+.btn-secondary:hover {
+    background: #E5E7EB;
+}
+
+/* =========================
+   MODAL CONFIRMACIÓN
+   ========================= */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.modal-box {
+    background: white;
+    border-radius: 22px;
+    padding: 32px 36px;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+    animation: modalIn .25s ease-out;
+}
+
+@keyframes modalIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.modal-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    background: #E6F0FF;
+    color: #2F5597;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+.modal-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1F2937;
+}
+
+.modal-text {
+    font-size: 14px;
+    color: #6B7280;
+    margin-top: 6px;
+    margin-bottom: 22px;
+}
+
+.modal-btn {
+    background: #2F5597;
+    color: white;
+    padding: 12px 26px;
+    border-radius: 14px;
+    font-weight: 500;
+}
+
+.modal-btn:hover {
+    background: #1E3A5F;
+}
+
+/* MUERTOS – SOLO EXTENSION VISUAL */
+
+.form-title i.fa-skull {
+    color: #DC2626;
+}
+
+.modal-icon.bg-red-100 {
+    background: #FEE2E2;
+}
+
+.modal-icon.text-red-600 {
+    color: #DC2626;
+}
+

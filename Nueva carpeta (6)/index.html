@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>AASA | Producción</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        aasa: {
+          blue: '#2F5597',
+          blueDark: '#1E3A5F',
+          orange: '#F28C28',
+          bg: '#F4F7FB'
+        }
+      }
+    }
+  }
+}
+</script>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-aasa-bg font-sans overflow-hidden">
+
+<!-- MENU SUPERIOR -->
+<header class="h-[90px] bg-aasa-blueDark text-white flex items-center px-8 shadow-lg">
+
+    <div class="flex items-center gap-3 mr-10">
+        <img src="logo_aasa.png" class="h-9">
+        <span class="text-xl font-semibold">Producción</span>
+    </div>
+
+    <nav class="flex gap-6 text-lg font-medium flex-1">
+        <button onclick="cargar('dashboard')" class="menu-top active">Dashboard</button>
+        <button onclick="cargar('maternidad')" class="menu-top">Maternidad</button>
+        <button onclick="cargar('gestacion')" class="menu-top">Gestación</button>
+        <button onclick="cargar('recria')" class="menu-top">Recría</button>
+        <button onclick="cargar('engorda')" class="menu-top">Engorda</button>
+    </nav>
+
+    <div class="flex items-center gap-4">
+        <div class="text-right leading-tight">
+            <p class="text-sm font-semibold">Sebastián Zuñiga</p>
+            <p class="text-xs text-white/70">Jefe Transformación Digital</p>
+        </div>
+        <div class="w-10 h-10 rounded-full bg-aasa-blue flex items-center justify-center">
+            <i class="fa-solid fa-user"></i>
+        </div>
+    </div>
+
+</header>
+
+<main id="contenido" class="h-[calc(100vh-90px)] overflow-auto p-10"></main>
+
+<style>
+.menu-top {
+    padding: 8px 14px;
+    border-radius: 10px;
+    transition: background 0.2s;
+}
+.menu-top:hover { background: rgba(255,255,255,0.15); }
+.menu-top.active { background: white; color: #2F5597; }
+
+
+.card-maternidad {
+    background: white;
+    border-radius: 22px;
+    padding: 28px;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.06);
+    cursor: pointer;
+    transition: 
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.card-maternidad:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.08);
+}
+.card-maternidad h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 18px;
+}
+.card-maternidad p {
+    font-size: 14px;
+    color: #6B7280;
+    margin-top: 6px;
+}
+.card-maternidad .icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card-maternidad i {
+    font-size: 22px;
+    color: #2F5597;
+}
+
+
+</style>
+
+<script src="app.js"></script>
+<!-- CSS MATERNIDAD -->
+<link rel="stylesheet" href="maternidad/maternidad.css">
+<link rel="stylesheet" href="maternidad/partos.css"> <!-- NUEVO -->
+<link rel="stylesheet" href="maternidad/muertos.css"> <!-- NUEVO -->
+
+<!-- SCRIPTS -->
+<script src="app.js"></script>
+<script src="maternidad/maternidad.js"></script>
+<script src="maternidad/partos.js"></script>
+<script src="maternidad/muertos.js"></script> <!-- NUEVO -->
+
+
+
+</body>
+</html>

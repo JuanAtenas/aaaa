@@ -1,0 +1,158 @@
+/* =========================
+   FORMULARIO MUERTOS
+========================= */
+
+.form-muertos {
+    background: white;
+    border-radius: 22px;
+    padding: 32px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.08);
+}
+
+/* TITULOS */
+.form-muertos .form-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #B91C1C;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.form-muertos .form-title i {
+    color: #DC2626;
+}
+
+/* LABELS */
+.form-muertos label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 6px;
+    display: block;
+}
+
+/* INPUTS */
+.form-muertos input,
+.form-muertos textarea,
+.form-muertos select {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #D1D5DB;
+    background: #F9FAFB;
+    transition: all .2s ease;
+}
+
+.form-muertos input:focus,
+.form-muertos textarea:focus,
+.form-muertos select:focus {
+    outline: none;
+    border-color: #DC2626;
+    box-shadow: 0 0 0 2px rgba(220,38,38,.15);
+    background: white;
+}
+
+/* BOTONES */
+.btn-danger {
+    background: #DC2626;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-danger:hover {
+    background: #B91C1C;
+}
+
+
+/* =========================
+   CARDS LATERALES COLOREADAS
+   ========================= */
+
+.side-card {
+    border-radius: 18px;
+    padding: 18px 20px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+    border-left: 6px solid transparent;
+}
+
+/* HEADER */
+.side-card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.side-card-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+/* TEXTOS */
+.side-card-title {
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.side-card ul {
+    font-size: 13px;
+    color: #374151;
+    line-height: 1.6;
+}
+
+/* =========================
+   VARIANTES DE COLOR
+   ========================= */
+
+/* 🔵 RESUMEN */
+.card-info {
+    background: linear-gradient(180deg, #F4F8FF, #FFFFFF);
+    border-left-color: #2F5597;
+}
+.card-info .side-card-icon {
+    background: #E6EEFF;
+    color: #2F5597;
+}
+
+/* 🟠 INDICADOR */
+.card-warning {
+    background: linear-gradient(180deg, #FFF7ED, #FFFFFF);
+    border-left-color: #F59E0B;
+}
+.card-warning .side-card-icon {
+    background: #FFEDD5;
+    color: #F59E0B;
+}
+
+/* 🔴 ALERTA */
+.card-danger {
+    background: linear-gradient(180deg, #FEF2F2, #FFFFFF);
+    border-left-color: #DC2626;
+}
+.card-danger .side-card-icon {
+    background: #FEE2E2;
+    color: #DC2626;
+}
+
+/* INDICADOR % */
+.indicador-valor {
+    font-size: 28px;
+    font-weight: 700;
+}
+.indicador-alto {
+    color: #DC2626;
+}
+
+

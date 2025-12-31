@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>AASA | Login</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Colores AASA -->
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    aasa: {
+                        blue: '#2F5597',
+                        blueDark: '#1E3A5F',
+                        orange: '#F28C28',
+                        light: '#F5F7FA'
+                    }
+                }
+            }
+        }
+    }
+    </script>
+
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-aasa-light font-sans flex items-center justify-center min-h-screen">
+
+<!-- CONTENEDOR -->
+<div class="w-full max-w-md bg-white rounded-2xl shadow-xl p-8">
+
+    <!-- LOGO -->
+    <div class="flex flex-col items-center mb-6">
+        <img src="logo_aasa.png" alt="AASA" class="h-12 mb-3">
+        <h1 class="text-2xl font-bold text-aasa-blue">
+            Producción
+        </h1>
+        <p class="text-sm text-gray-500">
+            Sistema de gestión productiva
+        </p>
+    </div>
+
+    <!-- FORM -->
+    <form action="index.html" class="space-y-5">
+
+        <!-- USUARIO -->
+        <div>
+            <label class="text-sm text-gray-600 block mb-1">
+                Usuario
+            </label>
+            <div class="relative">
+                <i class="fa-solid fa-user absolute left-3 top-3 text-gray-400"></i>
+                <input type="text" required
+                       placeholder="Ingrese su usuario"
+                       class="w-full pl-10 pr-3 py-2.5 
+                              rounded-lg border border-gray-300 
+                              focus:outline-none focus:ring-2 
+                              focus:ring-aasa-blue">
+            </div>
+        </div>
+
+        <!-- PASSWORD -->
+        <div>
+            <label class="text-sm text-gray-600 block mb-1">
+                Contraseña
+            </label>
+            <div class="relative">
+                <i class="fa-solid fa-lock absolute left-3 top-3 text-gray-400"></i>
+                <input type="password" required
+                       placeholder="Ingrese su contraseña"
+                       class="w-full pl-10 pr-3 py-2.5 
+                              rounded-lg border border-gray-300 
+                              focus:outline-none focus:ring-2 
+                              focus:ring-aasa-blue">
+            </div>
+        </div>
+
+        <!-- BOTON -->
+        <button type="submit"
+                class="w-full bg-aasa-blue text-white 
+                       py-2.5 rounded-lg font-semibold 
+                       hover:bg-aasa-blueDark transition">
+            Ingresar
+        </button>
+
+    </form>
+
+    <!-- FOOTER -->
+    <p class="text-xs text-center text-gray-400 mt-6">
+        © AASA – Transformación Digital
+    </p>
+
+</div>
+
+</body>
+</html>
